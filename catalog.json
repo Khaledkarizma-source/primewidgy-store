@@ -1,7 +1,5 @@
 
 {
-  "store_name": "Prime Widgy Store",
-  "version": 1,
-  "last_updated": "2026-12-22",
-  "widgets": []
+  "schemaVersion": 1,
+  "items": []
 }
