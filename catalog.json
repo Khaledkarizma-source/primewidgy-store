@@ -1,35 +1,4 @@
 {
   "schemaVersion": 1,
-  "items": [
-    {
-      "id": "day_prayer_date",
-      "version": 4,
-      "name_ar": "ويدجى ١",
-      "name_en": "Widgy 1",
-      "previewPath": "previews\/day_prayer_date_v4.png",
-      "packagePath": "packages\/day_prayer_date_v3.kwgt",
-      "published": true,
-      "description_ar": "أيام الأسبوع عربى_ التاريخ الهجري والميلادي _ مواقيت الصلاة",
-      "description_en": "Days of the week (Arabic) - Hijri and Gregorian calendars - Prayer times",
-      "category": "prayer",
-      "size": "4x2",
-      "sortOrder": 1,
-      "hidden": false,
-      "updatedAt": 1798008799283,
-      "isPremium": false,
-      "preset": {
-        "fontChoice": "cairo",
-        "elementScale": 0.7124214172363281,
-        "accentColorHex": "#F5F7FC",
-        "glassOpacity": 0,
-        "cornerRadiusPercent": 0.35698461532592773,
-        "glassEffectStrength": 0.015448011457920074,
-        "borderEnabled": true,
-        "showWeekday": true,
-        "showDates": true,
-        "showNextPrayer": true,
-        "showWeatherLocation": true
-      }
-    }
-  ]
+  "items": []
 }
