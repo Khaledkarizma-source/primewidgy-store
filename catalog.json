@@ -63,11 +63,11 @@
     },
     {
       "id": "clock_widgy",
-      "version": 2,
+      "version": 3,
       "name_ar": "بي ويدجى ١",
       "name_en": "P Widgy 1",
-      "previewPath": "previews\/clock_widgy_v1.png",
-      "packagePath": "packages\/clock_widgy_v2.kwgt",
+      "previewPath": "previews\/clock_widgy_v3.png",
+      "packagePath": "packages\/clock_widgy_v3.kwgt",
       "published": true,
       "description_ar": "ساعة_التاريخ الميلادي واليوم_البطارية_الطقس",
       "description_en": "Clock, date, day, battery, weather",
@@ -75,7 +75,7 @@
       "size": "4x4",
       "sortOrder": 0,
       "hidden": false,
-      "updatedAt": 1798044147580,
+      "updatedAt": 1798044635002,
       "isPremium": false,
       "preset": {
         "fontChoice": "cairo",
