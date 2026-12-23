@@ -3,11 +3,11 @@
   "items": [
     {
       "id": "day_prayer_date",
-      "version": 2,
+      "version": 3,
       "name_ar": "ويدجى ١",
       "name_en": "Widgy 1",
       "previewPath": "previews\/day_prayer_date_v2.png",
-      "packagePath": "packages\/day_prayer_date_v2.json",
+      "packagePath": "packages\/day_prayer_date_v3.kwgt",
       "published": true,
       "description_ar": "أيام الأسبوع عربى_ التاريخ الهجري والميلادي _ مواقيت الصلاة",
       "description_en": "Days of the week (Arabic) - Hijri and Gregorian calendars - Prayer times",
@@ -15,7 +15,7 @@
       "size": "4x2",
       "sortOrder": 1,
       "hidden": false,
-      "updatedAt": 1798007658990,
+      "updatedAt": 1798008779210,
       "isPremium": false,
       "preset": {
         "fontChoice": "cairo",
