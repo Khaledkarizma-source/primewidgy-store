@@ -60,6 +60,36 @@
         "showNextPrayer": true,
         "showWeatherLocation": true
       }
+    },
+    {
+      "id": "clock_date",
+      "version": 1,
+      "name_ar": "بي ويدجي ١",
+      "name_en": "P Widgy 1",
+      "previewPath": "previews\/clock_date_v1.png",
+      "packagePath": "packages\/clock_date_v1.kwgt",
+      "published": true,
+      "description_ar": "ساعة_التاريخ الميلادي واليوم_البطارية_الطقس",
+      "description_en": "Clock, date, day, battery, weather",
+      "category": "prayer",
+      "size": "4x4",
+      "sortOrder": 0,
+      "hidden": false,
+      "updatedAt": 1798045052899,
+      "isPremium": false,
+      "preset": {
+        "fontChoice": "cairo",
+        "elementScale": 0.699999988079071,
+        "accentColorHex": "#E9C77B",
+        "glassOpacity": 0.44999998807907104,
+        "cornerRadiusPercent": 0.6000000238418579,
+        "glassEffectStrength": 0.550000011920929,
+        "borderEnabled": true,
+        "showWeekday": true,
+        "showDates": true,
+        "showNextPrayer": true,
+        "showWeatherLocation": true
+      }
     }
   ]
 }
