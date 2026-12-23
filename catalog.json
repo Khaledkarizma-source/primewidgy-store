@@ -4,11 +4,32 @@
     {
       "id": "widgy-prayer",
       "version": 1,
-      "name_ar": "ويدجى",
-      "name_en": "Widgy",
-      "previewPath": "previews\/widgy-prayer_v1.png",
+      "name_ar": "بى ويدجي ٢",
+      "name_en": "PWidgy 2",
+      "previewPath": "previews\/widgy-prayer_v1.jpg",
       "packagePath": "packages\/widgy-prayer_v1.kwgt",
-      "published": true
+      "published": true,
+      "description_ar": "أيام الأسبوع عربى_ التاريخ الهجري والميلادي _ مواقيت الصلاة _ الطقس_الساعة",
+      "description_en": "Days of the week (Arabic) - Hijri and Gregorian calendars - Prayer times - Weather - Clock",
+      "category": "prayer",
+      "size": "4x4",
+      "sortOrder": 2,
+      "hidden": false,
+      "updatedAt": 1798025577004,
+      "isPremium": false,
+      "preset": {
+        "fontChoice": "cairo",
+        "elementScale": 0.699999988079071,
+        "accentColorHex": "#E9C77B",
+        "glassOpacity": 0.44999998807907104,
+        "cornerRadiusPercent": 0.6000000238418579,
+        "glassEffectStrength": 0.550000011920929,
+        "borderEnabled": true,
+        "showWeekday": true,
+        "showDates": true,
+        "showNextPrayer": true,
+        "showWeatherLocation": true
+      }
     }
   ]
 }
