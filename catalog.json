@@ -120,36 +120,6 @@
         "showNextPrayer": true,
         "showWeatherLocation": true
       }
-    },
-    {
-      "id": "date_clock_weather_2",
-      "version": 1,
-      "name_ar": "ويدجى ٤",
-      "name_en": "widgy 4",
-      "previewPath": "previews\/date_clock_weather_2_v1.png",
-      "packagePath": "packages\/date_clock_weather_2_v1.kwgt",
-      "published": false,
-      "description_ar": "التاريخ _الساعة_الطقس",
-      "description_en": "date_clock_weather",
-      "category": "weather",
-      "size": "4x2",
-      "sortOrder": 0,
-      "hidden": false,
-      "updatedAt": 1798087850422,
-      "isPremium": false,
-      "preset": {
-        "fontChoice": "cairo",
-        "elementScale": 0.699999988079071,
-        "accentColorHex": "#E9C77B",
-        "glassOpacity": 0.44999998807907104,
-        "cornerRadiusPercent": 0.6000000238418579,
-        "glassEffectStrength": 0.550000011920929,
-        "borderEnabled": true,
-        "showWeekday": true,
-        "showDates": true,
-        "showNextPrayer": true,
-        "showWeatherLocation": true
-      }
     }
   ]
 }
