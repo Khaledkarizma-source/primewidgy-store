@@ -213,11 +213,11 @@
     },
     {
       "id": "date_clock1",
-      "version": 1,
+      "version": 2,
       "name_ar": "بى ويدجى ٧",
       "name_en": "P Widgy 7",
       "previewPath": "previews\/date_clock1_v1.png",
-      "packagePath": "packages\/date_clock1_v1.kwgt",
+      "packagePath": "packages\/date_clock1_v2.kwgt",
       "published": false,
       "description_ar": "الساعة _التاريخ",
       "description_en": "Clock _ Date",
@@ -225,7 +225,7 @@
       "size": "4x4",
       "sortOrder": 0,
       "hidden": false,
-      "updatedAt": 1798220635873,
+      "updatedAt": 1798221956566,
       "isPremium": false,
       "preset": {
         "fontChoice": "cairo",
