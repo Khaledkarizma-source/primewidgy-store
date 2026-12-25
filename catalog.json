@@ -164,8 +164,8 @@
       "category": "minimal",
       "size": "2x2",
       "sortOrder": 0,
-      "hidden": false,
-      "updatedAt": 1798214720708,
+      "hidden": true,
+      "updatedAt": 1798232356757,
       "isPremium": false,
       "preset": {
         "fontChoice": "cairo",
