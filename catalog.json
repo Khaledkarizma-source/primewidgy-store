@@ -69,7 +69,7 @@
     },
     {
       "id": "clock_date",
-      "version": 2,
+      "version": 3,
       "name_ar": "بي ويدجي ١",
       "name_en": "P Widgy 1",
       "previewPath": "previews\/clock_date_v1.png",
@@ -81,7 +81,7 @@
       "size": "4x4",
       "sortOrder": 0,
       "hidden": false,
-      "updatedAt": 1798311673665,
+      "updatedAt": 1798311707509,
       "isPremium": false,
       "preset": {
         "fontChoice": "cairo",
