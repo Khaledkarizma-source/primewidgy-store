@@ -234,7 +234,7 @@
     },
     {
       "id": "date_clock1",
-      "version": 2,
+      "version": 3,
       "name_ar": "بى ويدجى ٧",
       "name_en": "P Widgy 7",
       "previewPath": "previews\/date_clock1_v1.png",
@@ -246,7 +246,7 @@
       "size": "4x4",
       "sortOrder": 0,
       "hidden": false,
-      "updatedAt": 1798232154296,
+      "updatedAt": 1798284246287,
       "isPremium": false,
       "preset": {
         "fontChoice": "cairo",
@@ -260,7 +260,7 @@
         "showDates": true,
         "showNextPrayer": true,
         "showWeatherLocation": true,
-        "hasGlass": false,
+        "hasGlass": true,
         "glassHug": true,
         "glassPaddingDp": 14
       }
