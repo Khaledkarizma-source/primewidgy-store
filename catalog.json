@@ -28,12 +28,15 @@
         "showWeekday": true,
         "showDates": true,
         "showNextPrayer": true,
-        "showWeatherLocation": true
+        "showWeatherLocation": true,
+        "hasGlass": false,
+        "glassHug": true,
+        "glassPaddingDp": 14
       }
     },
     {
       "id": "widgy-prayer_2",
-      "version": 1,
+      "version": 2,
       "name_ar": "ويدجى",
       "name_en": "Widgy",
       "previewPath": "previews\/widgy-prayer_2_v1.png",
@@ -45,7 +48,7 @@
       "size": "4x2",
       "sortOrder": 0,
       "hidden": false,
-      "updatedAt": 1798030400614,
+      "updatedAt": 1798284205871,
       "isPremium": false,
       "preset": {
         "fontChoice": "cairo",
@@ -58,7 +61,10 @@
         "showWeekday": true,
         "showDates": true,
         "showNextPrayer": true,
-        "showWeatherLocation": true
+        "showWeatherLocation": true,
+        "hasGlass": true,
+        "glassHug": true,
+        "glassPaddingDp": 14
       }
     },
     {
@@ -88,7 +94,10 @@
         "showWeekday": true,
         "showDates": true,
         "showNextPrayer": true,
-        "showWeatherLocation": true
+        "showWeatherLocation": true,
+        "hasGlass": false,
+        "glassHug": true,
+        "glassPaddingDp": 14
       }
     },
     {
@@ -118,7 +127,10 @@
         "showWeekday": true,
         "showDates": true,
         "showNextPrayer": true,
-        "showWeatherLocation": true
+        "showWeatherLocation": true,
+        "hasGlass": false,
+        "glassHug": true,
+        "glassPaddingDp": 14
       }
     },
     {
@@ -148,7 +160,10 @@
         "showWeekday": true,
         "showDates": true,
         "showNextPrayer": true,
-        "showWeatherLocation": true
+        "showWeatherLocation": true,
+        "hasGlass": false,
+        "glassHug": true,
+        "glassPaddingDp": 14
       }
     },
     {
@@ -178,7 +193,10 @@
         "showWeekday": true,
         "showDates": true,
         "showNextPrayer": true,
-        "showWeatherLocation": true
+        "showWeatherLocation": true,
+        "hasGlass": false,
+        "glassHug": true,
+        "glassPaddingDp": 14
       }
     },
     {
@@ -208,7 +226,10 @@
         "showWeekday": true,
         "showDates": true,
         "showNextPrayer": true,
-        "showWeatherLocation": true
+        "showWeatherLocation": true,
+        "hasGlass": false,
+        "glassHug": true,
+        "glassPaddingDp": 14
       }
     },
     {
@@ -238,7 +259,10 @@
         "showWeekday": true,
         "showDates": true,
         "showNextPrayer": true,
-        "showWeatherLocation": true
+        "showWeatherLocation": true,
+        "hasGlass": false,
+        "glassHug": true,
+        "glassPaddingDp": 14
       }
     }
   ]
