@@ -267,11 +267,11 @@
     },
     {
       "id": "clock_date_weather",
-      "version": 1,
+      "version": 2,
       "name_ar": "ويدجى ٨",
       "name_en": "PWidgy 8",
-      "previewPath": "previews\/clock_date_weather_v1.png",
-      "packagePath": "packages\/clock_date_weather_v1.kwgt",
+      "previewPath": "previews\/clock_date_weather_v2.png",
+      "packagePath": "packages\/clock_date_weather_v2.kwgt",
       "published": true,
       "description_ar": "ساعة كبيرة_التاريخ_الطقس",
       "description_en": "Large Clock_Date_Weather",
@@ -279,7 +279,7 @@
       "size": "4x4",
       "sortOrder": 0,
       "hidden": false,
-      "updatedAt": 1798297218629,
+      "updatedAt": 1798299281144,
       "isPremium": false,
       "preset": {
         "fontChoice": "cairo",
