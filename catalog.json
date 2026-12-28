@@ -168,11 +168,11 @@
     },
     {
       "id": "battery",
-      "version": 13,
+      "version": 14,
       "name_ar": "ويدجى ٥",
       "name_en": "Widgy 5",
       "previewPath": "previews\/battery_v11.png",
-      "packagePath": "packages\/battery_v13.kwgt",
+      "packagePath": "packages\/battery_v14.kwgt",
       "published": true,
       "description_ar": "روبوت البطارية",
       "description_en": "Battery Robot",
@@ -180,7 +180,7 @@
       "size": "2x2",
       "sortOrder": 0,
       "hidden": false,
-      "updatedAt": 1798440861570,
+      "updatedAt": 1798441773348,
       "isPremium": false,
       "preset": {
         "fontChoice": "cairo",
