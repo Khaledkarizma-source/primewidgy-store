@@ -399,11 +399,11 @@
     },
     {
       "id": "clock_analog",
-      "version": 2,
+      "version": 3,
       "name_ar": "ويدجى ١٢",
       "name_en": "P Widgy 12",
       "previewPath": "previews\/clock_analog_v1.png",
-      "packagePath": "packages\/clock_analog_v1.kwgt",
+      "packagePath": "packages\/clock_analog_v3.kwgt",
       "published": true,
       "description_ar": "ساعة عقارب",
       "description_en": "Analog clock",
@@ -411,7 +411,7 @@
       "size": "4x4",
       "sortOrder": 0,
       "hidden": false,
-      "updatedAt": 1798449397200,
+      "updatedAt": 1798450188328,
       "isPremium": false,
       "preset": {
         "fontChoice": "cairo",
