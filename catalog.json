@@ -410,8 +410,8 @@
       "category": "clock",
       "size": "2x2",
       "sortOrder": 0,
-      "hidden": true,
-      "updatedAt": 1798430995573,
+      "hidden": false,
+      "updatedAt": 1798448879564,
       "isPremium": false,
       "preset": {
         "fontChoice": "cairo",
