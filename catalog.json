@@ -47,8 +47,8 @@
       "category": "prayer",
       "size": "4x2",
       "sortOrder": 0,
-      "hidden": false,
-      "updatedAt": 1798380369657,
+      "hidden": true,
+      "updatedAt": 1798464477284,
       "isPremium": false,
       "preset": {
         "fontChoice": "cairo",
