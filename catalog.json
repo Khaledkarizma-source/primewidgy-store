@@ -498,11 +498,11 @@
     },
     {
       "id": "c_d_p_w",
-      "version": 1,
+      "version": 2,
       "name_ar": "ويدجى ١٦",
       "name_en": "P Widgy 16",
       "previewPath": "previews\/c_d_p_w_v1.png",
-      "packagePath": "packages\/c_d_p_w_v1.kwgt",
+      "packagePath": "packages\/c_d_p_w_v2.kwgt",
       "published": true,
       "description_ar": "الساعة_التاريخ_الصلاة التالية_الطقس",
       "description_en": "Time_Date_Next Prayer_Weather",
@@ -510,7 +510,7 @@
       "size": "4x2",
       "sortOrder": 0,
       "hidden": false,
-      "updatedAt": 1798465633088,
+      "updatedAt": 1798465744996,
       "isPremium": false,
       "preset": {
         "fontChoice": "cairo",
