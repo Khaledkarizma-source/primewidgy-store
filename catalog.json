@@ -201,11 +201,11 @@
     },
     {
       "id": "battery_flash",
-      "version": 1,
+      "version": 2,
       "name_ar": "بى ويدجى ٦",
       "name_en": "P Widgy 6",
-      "previewPath": "previews\/battery_flash_v1.png",
-      "packagePath": "packages\/battery_flash_v1.kwgt",
+      "previewPath": "previews\/battery_flash_v2.png",
+      "packagePath": "packages\/battery_flash_v2.kwgt",
       "published": true,
       "description_ar": "بطارية",
       "description_en": "Battery",
@@ -213,7 +213,7 @@
       "size": "2x2",
       "sortOrder": 0,
       "hidden": false,
-      "updatedAt": 1798572692112,
+      "updatedAt": 1798574885870,
       "isPremium": false,
       "preset": {
         "fontChoice": "cairo",
