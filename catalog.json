@@ -531,7 +531,7 @@
     },
     {
       "id": "weather",
-      "version": 4,
+      "version": 5,
       "name_ar": "ويدجى ١٧",
       "name_en": "P Widgy 17",
       "previewPath": "previews\/weather_v3.png",
@@ -540,10 +540,10 @@
       "description_ar": "الطقس بالتفاصيل",
       "description_en": "Weather in detail",
       "category": "weather",
-      "size": "4x2",
+      "size": "2x2",
       "sortOrder": 0,
       "hidden": false,
-      "updatedAt": 1798549037439,
+      "updatedAt": 1798549066735,
       "isPremium": false,
       "preset": {
         "fontChoice": "cairo",
