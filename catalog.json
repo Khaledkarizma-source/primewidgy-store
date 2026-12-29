@@ -168,7 +168,7 @@
     },
     {
       "id": "battery",
-      "version": 14,
+      "version": 15,
       "name_ar": "ويدجى ٥",
       "name_en": "Widgy 5",
       "previewPath": "previews\/battery_v11.png",
@@ -180,7 +180,7 @@
       "size": "2x2",
       "sortOrder": 0,
       "hidden": false,
-      "updatedAt": 1798441773348,
+      "updatedAt": 1798543087126,
       "isPremium": false,
       "preset": {
         "fontChoice": "cairo",
