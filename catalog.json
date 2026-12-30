@@ -564,7 +564,7 @@
     },
     {
       "id": "clock_long",
-      "version": 2,
+      "version": 3,
       "name_ar": "ويدجى ١٨",
       "name_en": "P Widgy 18",
       "previewPath": "previews\/clock_long_v1.png",
@@ -572,11 +572,11 @@
       "published": true,
       "description_ar": "ساعة رقمية طوليه",
       "description_en": "Long digital clock",
-      "category": "prayer",
+      "category": "clock",
       "size": "4x4",
       "sortOrder": 0,
       "hidden": false,
-      "updatedAt": 1798573179937,
+      "updatedAt": 1798607305867,
       "isPremium": false,
       "preset": {
         "fontChoice": "cairo",
