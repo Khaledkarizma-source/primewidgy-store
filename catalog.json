@@ -597,7 +597,7 @@
     },
     {
       "id": "pw",
-      "version": 1,
+      "version": 2,
       "name_ar": "ويدجى تيست",
       "name_en": "Widgy test",
       "previewPath": "previews\/pw_v1.png",
@@ -609,7 +609,7 @@
       "size": "4x4",
       "sortOrder": 0,
       "hidden": false,
-      "updatedAt": 1798626575227,
+      "updatedAt": 1798626604410,
       "isPremium": false,
       "preset": {
         "fontChoice": "cairo",
