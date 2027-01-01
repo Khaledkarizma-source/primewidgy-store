@@ -663,11 +663,11 @@
     },
     {
       "id": "test",
-      "version": 1,
+      "version": 2,
       "name_ar": "اختبار",
       "name_en": "test",
       "previewPath": "previews\/test_v1.png",
-      "packagePath": "packages\/test_v1.kwgt",
+      "packagePath": "packages\/test_v2.kwgt",
       "published": true,
       "description_ar": "اختبار",
       "description_en": "test",
@@ -675,7 +675,7 @@
       "size": "4x4",
       "sortOrder": 0,
       "hidden": false,
-      "updatedAt": 1798841005561,
+      "updatedAt": 1798841076216,
       "isPremium": false,
       "preset": {
         "fontChoice": "cairo",
